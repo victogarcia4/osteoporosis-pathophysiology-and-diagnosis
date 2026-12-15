@@ -1,0 +1,49 @@
+Osteoporosis | Pathophysiology & diagnosis with DXA
+BIOL 2401  /  Chapter 7  /  Skeletal System: Bones
+Descriptive transcript  •  02:46
+
+00:00:00.000  Hidden loss of strength
+Visual — A cutaway through the body of one vertebra reveals a fine connected network. Trabeculae share the load. Laboratory view — Vertebra with a broad body and posterior processes.
+[00:00:01.000 – 00:00:06.888] Two vertebrae can look similar from the outside. Why might one collapse under a load the other can support?
+[00:00:07.268 – 00:00:17.039] Look inside. Thin plates and rods called trabeculae connect across the interior. Together with the compact shell, they distribute forces through the vertebral body.
+
+00:00:17.939  A remodeling deficit
+Visual — A shallow excavated surface remains between sparse cells at its edges. Removal exceeds replacement.
+[00:00:18.589 – 00:00:28.381] During remodeling, osteoclasts excavate a small pit. Osteoblasts normally replace the missing tissue. Watch what happens when the refill stops early.
+[00:00:28.761 – 00:00:35.758] A small deficit remains. Repeat that imbalance across thousands of sites over many years, and bone mass declines.
+
+00:00:36.658  Lost connections
+Visual — An enlarged view shows thin interrupted plates with wide irregular gaps. Thin struts can disappear.
+[00:00:37.308 – 00:00:47.079] After menopause, lower estrogen levels can accelerate bone resorption. Aging can also reduce formation. Men can develop osteoporosis too.
+[00:00:47.459 – 00:00:56.483] Watch the struts thin and some connections disappear. The spaces widen. The outer cortex can also thin, leaving fewer supports to carry the load.
+
+00:00:57.383  Fragility fracture
+Visual — The front of the middle vertebral body is shorter than the back, forming a wedge. The front of the body loses height. Laboratory view — Spine and pelvis in lateral view.
+[00:00:58.033 – 00:01:05.755] Osteoporosis may go unnoticed until a fracture. Watch the front of this weakened vertebral body compress into a wedge.
+[00:01:06.135 – 00:01:16.226] A fracture after a fall from standing height can also signal fragility. Common sites include the hip and wrist. How can we assess bone density before a fracture?
+
+00:01:17.126  The DXA scan
+Visual — A narrow scanning arm sits over a long flat examination table. Two X-ray energies distinguish tissue. Laboratory view — Pelvic model with paired hip sockets.
+[00:01:17.776 – 00:01:27.248] Dual energy X-ray absorptiometry, often called a DEXA scan, measures bone mineral density. The scanner passes over the hip or lower spine.
+[00:01:27.628 – 00:01:37.441] It uses two X-ray energies. Bone and soft tissue absorb them differently, allowing the instrument to estimate how much mineral lies in the scanned region.
+
+00:01:38.341  Areal density
+Visual — Two blocks have equal front areas. The right block has fewer struts. Mineral content divided by area
+[00:01:38.991 – 00:01:47.823] Imagine two regions with the same projected area. The region on the right contains less mineral, so its areal bone mineral density is lower.
+[00:01:48.203 – 00:01:55.649] The report gives grams per square centimeter. This measurement cannot show every missing connection between individual trabeculae.
+
+00:01:56.549  Reading a T-score
+Visual — A narrow region joins the rounded head to the upper shaft of a thigh bone. −2.7 is below the −2.5 threshold. Laboratory view — Femur with a rounded head and a long shaft.
+[00:01:57.199 – 00:02:07.865] A T-score tells how many standard deviations a measurement lies above or below a young adult reference mean. Consider a woman aged sixty-eight, well past menopause.
+[00:02:08.245 – 00:02:17.632] Her femoral neck score is minus two point seven. That meets the density criterion for osteoporosis, a score of minus two point five or lower.
+
+00:02:18.532  Clinical context
+Visual — Two vertebral bodies have similar outer contours but different internal networks. Density is one part of fracture risk.
+[00:02:19.182 – 00:02:30.851] That threshold applies at valid central sites in postmenopausal women and men aged fifty or older. In younger adults, age comparisons using Z-scores are generally preferred.
+[00:02:31.231 – 00:02:41.151] Return to the two vertebrae. Density helps explain the difference in strength. Clinicians also consider fracture history, age and falls when assessing future risk.
+
+00:02:42.051  Credits
+Created by Dr. Victor Garcia Martinez, MSN-FNP, RN
+Associate Professor
+Lone Star College-North Harris
+American English narration by Kokoro af_heart.
