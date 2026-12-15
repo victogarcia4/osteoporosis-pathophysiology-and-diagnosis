@@ -1,6 +1,6 @@
 # Osteoporosis handoff
 
-Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-osteoporosis.netlify.app/) · [GitHub](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis) · [Chapter home](https://dr-garcia-bones.netlify.app/)
+Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-osteoporosis.netlify.app/) · [GitHub](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis) · [Chapter home](https://dr-garcia-bones-and-joints.netlify.app/)
 
 Repository · [victogarcia4/osteoporosis-pathophysiology-and-diagnosis](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis)
 

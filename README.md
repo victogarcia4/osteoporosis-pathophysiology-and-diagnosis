@@ -11,7 +11,7 @@ Choose a chapter, listen with still frames or use the timed transcript. Identify
 
 OpenStax, *Anatomy and Physiology 2e* · [Section 6.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-exercise-nutrition-hormones-and-bone-tissue) · [Section 6.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure)
 
-Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-osteoporosis.netlify.app/) · [GitHub](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis) · [Chapter home](https://dr-garcia-bones.netlify.app/)
+Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-osteoporosis.netlify.app/) · [GitHub](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis) · [Chapter home](https://dr-garcia-bones-and-joints.netlify.app/)
 
 [Repository](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis) · [Plan](plan.md) · [Handoff](handoff.md)
 
