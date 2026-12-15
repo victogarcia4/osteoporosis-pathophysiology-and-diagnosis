@@ -2,7 +2,7 @@
 
 Video approval received on December 15, 2026. [Netlify site](https://dr-garcia-osteoporosis.netlify.app/) · [GitHub](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis) · [Chapter home](https://dr-garcia-bones.netlify.app/)
 
-Assigned destination · https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis
+Repository · [victogarcia4/osteoporosis-pathophysiology-and-diagnosis](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis)
 
 In the instructor’s local workspace, the complete 02:46 local master is in `Video/Osteoporosis.mp4`. The video, descriptive text companion and English WebVTT are together in Video. Open app/index.html directly or run `python production/preview.py` on port 4704. The local chapter link uses the surrounding Chapter 7 folder. Only the web application, deployment settings and documentation are in this repository. The master and production tools stay in the instructor’s local archive.
 
@@ -27,13 +27,17 @@ Chrome via Playwright opened all four local apps and the review page. All eight 
 
 The five activity views per lesson fit at 320, 390, 768, 1024 and 1366 CSS pixels with default settings and with 200% text, extra spacing and high contrast together. Alt+A, Escape, saved preferences, reset and operating-system reduced motion were tested. The visible CC label is now included in the accessible name. A repeat axe-core scan found zero violations for the selected WCAG A and AA rules on the chapter home and the 20 lesson activity views. Chrome reported no page exceptions during the final interaction test.
 
-Automated tests do not certify accessibility. The instructor approved the videos. Automated tests do not assess narration quality or replace human screen-reader and physical-device reviews.
-
-## Release
-
-Deployment target · GitHub main branch, Netlify publish directory `app`, no build command.
+Automated tests do not certify accessibility. The instructor approved the videos. Human screen-reader and physical-device reviews are separate.
 
 ## SHA-256
 
 - Master `35a82a57aa716e6de52ff589080f075640fe074c3fc6aaa6363790cf2e3e6839`
 - Web `491f71299ddb2a40f4bf32016cef49246b1697fcbcc3bcea03511b1886f8d70a`
+
+## Published release
+
+Published on December 15, 2026. Netlify is connected directly to the GitHub main branch. The publish directory is `app` and no build command is required. The public files matched the committed app files. Each lesson links back to the chapter home. Open the original chapter folder locally to use the offline links.
+
+The production review in Chrome covered the chapter links, playback, seeking, English captions, listening with stills, transcript navigation, the atlas, the four narrated predictions and the three scored activities. Scores, retries and resets worked. Responsive checks included 320 to 1366 CSS pixels, 200% text, extended spacing, high contrast and reduced motion. Automated axe-core checks reported no violations on the chapter home and the 20 activity views under the selected WCAG A and AA rules. Physical devices and human screen-reader review remain outside those checks.
+
+The [initial application commit](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis/commit/c185551f1f17c45144bf8a83800eed16e3102964) contains 38 published files. The server returned HTTP 206 for a video byte range and served the captions as text/vtt.

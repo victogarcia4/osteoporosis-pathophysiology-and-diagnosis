@@ -26,4 +26,10 @@ Use the eight image prompts and function matches to prepare for the ten-question
 
 OpenStax, *Anatomy and Physiology 2e* · [Section 6.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-6-exercise-nutrition-hormones-and-bone-tissue) · [Section 6.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure)
 
-Deployment target · GitHub main branch, Netlify publish directory `app`, no build command.
+## Published release
+
+Published on December 15, 2026. Netlify is connected directly to the GitHub main branch. The publish directory is `app` and no build command is required. The public files matched the committed app files. Each lesson links back to the chapter home. Open the original chapter folder locally to use the offline links.
+
+The production review in Chrome covered the chapter links, playback, seeking, English captions, listening with stills, transcript navigation, the atlas, the four narrated predictions and the three scored activities. Scores, retries and resets worked. Responsive checks included 320 to 1366 CSS pixels, 200% text, extended spacing, high contrast and reduced motion. Automated axe-core checks reported no violations on the chapter home and the 20 activity views under the selected WCAG A and AA rules. Physical devices and human screen-reader review remain outside those checks.
+
+The [initial application commit](https://github.com/victogarcia4/osteoporosis-pathophysiology-and-diagnosis/commit/c185551f1f17c45144bf8a83800eed16e3102964) contains 38 published files. The server returned HTTP 206 for a video byte range and served the captions as text/vtt.

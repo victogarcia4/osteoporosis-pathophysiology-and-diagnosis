@@ -10,3 +10,4 @@
 __pycache__/
 .netlify/
 .ruff_cache/
+/production/
