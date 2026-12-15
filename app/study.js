@@ -418,4 +418,4 @@ $("condition").onchange = setCase;
 $("reveal").onclick = () => reveal($("effect").hidden);
 setCase();
 
-if (location.protocol === "file:") $("home").href = "../../bones-anatomy-and-physiology/app/index.html";
+if (location.protocol === "file:" || location.pathname.includes("/osteoporosis-pathophysiology-and-diagnosis/app/")) $("home").href = "../../bones-anatomy-and-physiology/app/index.html";
